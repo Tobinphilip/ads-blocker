@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="styles.css" />
+  <title>Ad Blocker</title>
+</head>
+<body>
+  <div class="container">
+    <h1>Ad Blocker</h1>
+    <div id="count-display">
+      <span id="count-number">0</span>
+      <span id="count-label">ads blocked on this page</span>
+    </div>
+    <div class="toggle-wrapper">
+      <label class="toggle">
+        <input type="checkbox" id="toggle" />
+        <span class="slider"></span>
+      </label>
+      <span id="toggle-label">Blocking ads</span>
+    </div>
+    <p id="stats">Rules active: 100</p>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
